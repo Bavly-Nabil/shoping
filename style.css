@@ -1,0 +1,107 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial,sans-serif;
+    box-sizing: border-box;
+
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    padding: 0%;
+    
+}
+nav ul li{
+    list-style: none;
+    
+}
+nav ul li a{
+    text-decoration: none;
+    max-width: 15%;
+    font-size: 1.9em;
+    font-weight: 800;
+   
+}
+
+.section{
+    width: 95%;
+    border: #000 solid 1px;
+    display: inline-block;
+   box-shadow: 0px 15px 20px rgba(0, 0, 0, 0.2);
+   border-radius: 20px;
+   padding: 50px 10px;
+  
+}
+#saveng{
+    text-align: center;
+}
+/*
+.section2{
+    width: 95%;
+    border: #000 solid 1px;
+    display: inline-block;
+   box-shadow: 0px 15px 20px rgba(0, 0, 0, 0.2);
+   border-radius: 20px;
+   padding: 50px 10px;
+}
+#loveng{
+    text-align: center;
+}*/
+#cardProduct a{
+    width: 100%;
+    display: inline-block;
+    justify-content: space-between;
+    text-align: center;
+   
+
+}
+span{
+    display: flex;
+    justify-content: space-between;
+    width: 100%;
+    flex-direction: row-reverse;
+}
+.sectionTow{
+    width: 90%;
+    background-color: rgba(186, 190, 186, 0.856);
+    color: #000;
+    position: fixed;
+    bottom: 1%;
+    display: flex;
+    justify-content: space-between;
+    font-size: 2em;
+    font-weight: 900;
+    font-weight: 900;
+   text-align: center;
+}
+#deletCartd{
+    padding-left: 15px;
+}
+#orderUP{
+    padding-right: 15px;
+}
+#order{
+   display: none;
+}
+#order input{
+    padding-left: 10px;
+    margin-bottom: 10px;
+
+}
+#order button{
+    outline: none;
+    background-color: rgb(118, 57, 175);
+    border: 0%;
+    border-radius: 15px;
+    color: #ffffff;
+    min-width: 200px;
+    font-size: 1.2em;
+    font-weight: 700;
+    transition: 0.5s;
+}
+#order button:hover{
+    transform: scale(1.1);
+    letter-spacing: 2px;
+    background-color: rgb(159, 94, 221);
+}

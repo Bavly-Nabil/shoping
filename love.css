@@ -1,0 +1,75 @@
+*{
+    margin: 0;
+    padding: 0;
+    font-family: Arial,sans-serif;
+    box-sizing: border-box;
+
+}
+
+nav ul{
+    display: flex;
+    justify-content: space-around;
+    padding: 0%;
+}
+nav ul li{
+    list-style: none;
+    
+}
+nav ul li a{
+    text-decoration: none;
+    max-width: 15%;
+    font-size: 1.9em;
+    font-weight: 800;
+   
+}
+.section2{
+    width: 95%;
+    border: #000 solid 1px;
+    display: inline-block;
+   box-shadow: 0px 15px 20px rgba(0, 0, 0, 0.2);
+   border-radius: 20px;
+   padding: 50px 10px;
+  
+}
+ #loveng{
+    text-align: center;
+}
+#cardProductlov{
+  
+}
+span{
+    width: 100%;
+    flex-direction: row-reverse;
+    display: flex;
+    justify-content: space-between;
+}
+#heart:focus{
+   color: #000;
+
+}
+#OrderINd{
+    display: none;
+ }
+
+ #OrderINd input{
+     padding-left: 10px;
+     margin-bottom: 10px;
+ 
+ }
+ #OrderINd button{
+     outline: none;
+     background-color: rgb(118, 57, 175);
+     border: 0%;
+     border-radius: 15px;
+     color: #ffffff;
+     min-width: 200px;
+     font-size: 1.2em;
+     font-weight: 700;
+     transition: 0.5s;
+ }
+ #OrderINd button:hover{
+     transform: scale(1.1);
+     letter-spacing: 2px;
+     background-color: rgb(159, 94, 221);
+ }
+ 
